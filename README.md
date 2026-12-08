@@ -1,24 +1,26 @@
 # Rust desk
 
 ```
-                        .-----------.
-                       /   The Book  \
-                       |             |
-                       |  ownership  |
-                       |  one owner  |
-                        '-----------'
-                              ||
-                              ||
-            (\(\              ||              /)/)
-            (-.-)-------------++-------------(-.-)
-           o_(")(")                        (")(")_o
-                      \                /
-                       \--------------/
-                        |            |
-                        | rust desk  |
-                        |____________|
-                           |      |
-                          / \    / \
+                    .                     .
+                 .     .    RUST DESK    .     .
+                    .                     .
+
+            (\(\            (\(\            (\(\
+            (-.-)           (-.-)           (-.-)
+           o_(")(")        o_(")(")        o_(")(")
+             | |             | |             | |
+          +-------+       +-------+       +-------+
+          | read  |       | try   |       | ask   |
+          +-------+       +-------+       +-------+
+     =====|=======|=======|=======|=======|=======|=====
+     |          _____________________________          |
+     |         /          The Book           \         |
+     |        |    one owner. then drop.      |        |
+     |         \_____________________________/         |
+     |_________________________________________________|
+        | |                                         | |
+     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~
+           . . . .    still on this page    . . . .
 ```
 
 An English study desk for Rust, built as a small website. Lessons are original notes. Each one links to the official page it follows. The [Book](https://doc.rust-lang.org/book/), [Rust by Example](https://doc.rust-lang.org/rust-by-example/), and [Rustlings](https://github.com/rust-lang/rustlings/) stay on their own sites. This project does not copy their text.
