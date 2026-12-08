@@ -1,5 +1,26 @@
 # Rust desk
 
+```
+                        .-----------.
+                       /   The Book  \
+                       |             |
+                       |  ownership  |
+                       |  one owner  |
+                        '-----------'
+                              ||
+                              ||
+            (\(\              ||              /)/)
+            (-.-)-------------++-------------(-.-)
+           o_(")(")                        (")(")_o
+                      \                /
+                       \--------------/
+                        |            |
+                        | rust desk  |
+                        |____________|
+                           |      |
+                          / \    / \
+```
+
 An English study desk for Rust, built as a small website. Lessons are original notes. Each one links to the official page it follows. The [Book](https://doc.rust-lang.org/book/), [Rust by Example](https://doc.rust-lang.org/rust-by-example/), and [Rustlings](https://github.com/rust-lang/rustlings/) stay on their own sites. This project does not copy their text.
 
 The path follows the official [Learn Rust](https://www.rust-lang.org/learn) map:
