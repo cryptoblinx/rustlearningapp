@@ -1,0 +1,8 @@
+name = "rust-desk"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-08"
+
+# Forks: create your own namespace and paste that id here. This id is one account's store, not a credential.
+[[kv_namespaces]]
+binding = "SYNC"
+id = "fd1438f0c27445d5915920e20293a23d"

@@ -1,0 +1,13 @@
+{
+  "name": "Rust desk",
+  "short_name": "Rust desk",
+  "description": "A personal desk for the first chapters of the Rust book.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#140e1c",
+  "theme_color": "#140e1c",
+  "lang": "en",
+  "icons": [
+    { "src": "./favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
