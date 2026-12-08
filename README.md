@@ -1,27 +1,6 @@
 # Rust desk
 
-```
-                    .                     .
-                 .     .    RUST DESK    .     .
-                    .                     .
-
-            (\(\            (\(\            (\(\
-            (-.-)           (-.-)           (-.-)
-           o_(")(")        o_(")(")        o_(")(")
-             | |             | |             | |
-          +-------+       +-------+       +-------+
-          | read  |       | try   |       | ask   |
-          +-------+       +-------+       +-------+
-     =====|=======|=======|=======|=======|=======|=====
-     |          _____________________________          |
-     |         /          The Book           \         |
-     |        |    one owner. then drop.      |        |
-     |         \_____________________________/         |
-     |_________________________________________________|
-        | |                                         | |
-     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~
-           . . . .    still on this page    . . . .
-```
+![Three crabs on a desk: one reading, one at a terminal, one with notes. Labels read, try, and ask.](art/studying-crabs.jpg)
 
 An English study desk for Rust, built as a small website. Lessons are original notes. Each one links to the official page it follows. The [Book](https://doc.rust-lang.org/book/), [Rust by Example](https://doc.rust-lang.org/rust-by-example/), and [Rustlings](https://github.com/rust-lang/rustlings/) stay on their own sites. This project does not copy their text.
 
